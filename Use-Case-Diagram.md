@@ -1,1 +1,1 @@
-
+[Use Case Diagram]![](https://raw.githubusercontent.com/vvaldez13/Smapp/5355722828794a4abcd1f51fa0a74ad3743e3583/pictures/UCD2.png)
